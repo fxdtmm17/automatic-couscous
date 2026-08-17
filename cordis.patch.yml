@@ -1,0 +1,6 @@
+- insert:
+  - id: dsh-pink-token-float
+    html:
+      postBody:
+        - type: module
+          src: "./client.js"
